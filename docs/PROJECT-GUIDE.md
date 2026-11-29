@@ -492,6 +492,17 @@ The most flexible and most widely transferable target; most labs run locally on 
 
 **More drills:** scale a consumer to zero when the queue is empty (`minReplicaCount: 0`) and measure the cold-start delay of the first message; pre-scale for a known busy window with the cron scaler; find the HPA that KEDA created for you, edit it by hand and watch KEDA put it back; then chain it to node scaling: a queue flood makes KEDA add pods that don't fit, and Karpenter (K8S-21) adds nodes for them.
 
+**Absorb an order spike on EKS (SQS + KEDA + Karpenter):**
+- **The before-and-after:** first, an API that sends the confirmation email inline, scaled by a CPU-based HPA. A k6 spike of thousands of orders times out and loses orders before the HPA reacts. Then the API only writes the order to SQS and returns `202 Accepted`, and KEDA scales email workers on the queue length (say, 50 messages per pod). Record the response times, lost orders and time to drain the queue both ways.
+- **KEDA needs its own AWS access:** the SQS scaler reads the queue length with `sqs:GetQueueAttributes`. Give KEDA (or the workload, through a `TriggerAuthentication`) an IAM role through Pod Identity (F-18). With the role missing, KEDA's logs show AccessDenied, and the workers never scale.
+- **Spare capacity for spikes:** run low-priority placeholder pods (the `pause` image with a negative-priority `PriorityClass`) that reserve room on warm nodes. Real workers evict them and start in seconds, while Karpenter (K8S-21) adds a node for the evicted placeholders. Measure time-to-first-processed-message with and without them.
+- **Scale-in without losing or doubling work:**
+  - On `SIGTERM`, a worker stops taking messages and finishes its current one. `terminationGracePeriodSeconds` and the queue's visibility timeout are both longer than the longest job.
+  - Use a ScaledJob instead of a ScaledObject when each message is a long task.
+  - Kill a worker mid-message on purpose: the message reappears and is processed once, because an idempotency key stops a second email.
+  - A malformed message goes to a dead-letter queue after three tries (as in SL-04) instead of blocking the queue.
+- **Scale back down:** once the queue is empty, workers drop to zero and Karpenter consolidates away the empty nodes.
+
 #### K8S-06. Run a stateful workload using StatefulSet and PVC 🏠
 **Learn:** StatefulSet identities, headless Services, PVC/PV and storage classes.  
 **Build:** One MongoDB/MySQL instance with a PVC.  

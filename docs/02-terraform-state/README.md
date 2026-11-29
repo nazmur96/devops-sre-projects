@@ -1,5 +1,7 @@
 # Lab 02 — Terraform remote state, modules and locks
 
+> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 **Master catalog project #16. Completed build and proof session: November 6, 2026. Cleanup verified complete.**
 
 This lab teaches how to share Terraform's resource record safely and reuse the same network code. You create a small AWS network, store its state in S3, and deliberately make two applies compete for the same state lock.

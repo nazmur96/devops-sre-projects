@@ -1,5 +1,7 @@
 # Terraform reference: every component and its purpose
 
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 This is a quick reference for our EKS lab. These items describe the intended configuration; they do not prove successful deployment. See the deployment guide for recorded results.
 
 ## Terraform basics

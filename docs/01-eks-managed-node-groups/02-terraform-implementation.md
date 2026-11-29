@@ -1,5 +1,7 @@
 # Terraform implementation, step by step
 
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 All commands in this guide run in the **devcontainer** unless marked otherwise. We wrote the following files incrementally, explained each resource, and ran formatting and validation throughout. These are full source snapshots at this checkpoint. The node type is updated to t3.small following the failed first apply; guide 06 records why.
 
 ## Create the Terraform directory

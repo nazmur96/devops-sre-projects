@@ -1,5 +1,7 @@
 # Understand the project before typing commands
 
+> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Configuration, AWS and state
 
 Your `.tf` files describe what you want. AWS contains the actual resources. Terraform state connects resource addresses in your code to AWS resource IDs.

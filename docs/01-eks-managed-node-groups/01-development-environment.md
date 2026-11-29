@@ -1,5 +1,7 @@
 # Development environment and authentication
 
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Development environment
 
 Docker runs the container; DevPod creates it and provides SSH access. The devcontainer defines Ubuntu userland, and mise installs the declared project tools inside it. A graphical editor is optional.

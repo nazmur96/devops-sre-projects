@@ -1,5 +1,7 @@
 # Lab 04 — Restrictive AWS security groups
 
+> **Current catalog: F-21.** This is legacy local lab 04; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 **Master catalog #18: Build restrictive AWS security groups and test traffic.
 Build and proof session: November 8, 2026.**
 

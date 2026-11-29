@@ -1,5 +1,7 @@
 # Terraform Project 02 — Explained as a Conversation Between Folders
 
+> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 Imagine your Terraform project is a small company. Every folder is a different employee with a particular job.
 
 Instead of reading Terraform only as code, follow a conversation between these employees. By the end, you will understand who talks to whom, what information they exchange, and why the same filenames appear in different folders.

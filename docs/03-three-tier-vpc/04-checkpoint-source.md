@@ -1,5 +1,7 @@
 # Complete checkpoint source — November 7, 2026
 
+> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 These are the complete files written so far for catalog #17, lab 03. This is an
 **unfinished implementation**, not a ready-to-apply application. EC2 resources,
 startup/bootstrap wiring, target registrations and state-backend selection are

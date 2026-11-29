@@ -1,5 +1,7 @@
 # Concepts
 
+> **Current catalog: F-21.** This is legacy local lab 04; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Security groups in one table
 
 | Idea | Meaning in this lab |

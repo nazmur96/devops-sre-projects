@@ -1,5 +1,7 @@
 # Design and concepts
 
+> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Inventory
 
 | Component | Count | Purpose / current implementation |

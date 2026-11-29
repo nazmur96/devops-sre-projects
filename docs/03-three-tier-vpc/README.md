@@ -1,5 +1,7 @@
 # Lab 03 — Three-tier AWS VPC
 
+> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 **Master catalog #17: Build a 3-tier AWS VPC with public/private subnets.**
 
 **Checkpoint — November 7, 2026: implementation in progress; not deployed.**

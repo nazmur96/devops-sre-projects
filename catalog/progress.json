@@ -1,0 +1,30 @@
+{
+  "F-14": {
+    "status": "Available",
+    "guide": "docs/02-terraform-state/README.md",
+    "legacyLab": "02",
+    "legacyCatalog": "16",
+    "evidence": "Build, proofs and cleanup recorded complete on November 6, 2026."
+  },
+  "F-20": {
+    "status": "In progress",
+    "guide": "docs/03-three-tier-vpc/README.md",
+    "legacyLab": "03",
+    "legacyCatalog": "17",
+    "evidence": "Implementation checkpoint dated November 7, 2026; not deployed and live proofs pending."
+  },
+  "F-21": {
+    "status": "Available",
+    "guide": "docs/04-security-groups/README.md",
+    "legacyLab": "04",
+    "legacyCatalog": "18",
+    "evidence": "Build, allowed/denied traffic proofs and cleanup recorded complete on November 8, 2026."
+  },
+  "K8S-16": {
+    "status": "Available",
+    "guide": "docs/01-eks-managed-node-groups/01-development-environment.md",
+    "legacyLab": "01",
+    "legacyCatalog": "23",
+    "evidence": "Build and required proofs recorded complete. November 6 cleanup checks found empty state and no named cluster, VPC or NAT Elastic IP; a separate orphaned-volume scan was not captured."
+  }
+}

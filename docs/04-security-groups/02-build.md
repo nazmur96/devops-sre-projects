@@ -1,5 +1,7 @@
 # Build the lab step by step
 
+> **Current catalog: F-21.** This is legacy local lab 04; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 This records the November 8, 2026 session. The learner wrote every file and ran
 every project command, one small step at a time. Everything below is the final
 committed code. Do not reapply blindly: start from a fresh plan, and ask before

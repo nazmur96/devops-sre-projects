@@ -1,5 +1,7 @@
 # Proofs, troubleshooting and cleanup
 
+> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Proof 1 — a clean plan
 
 **DevPod terminal, `/workspaces/eks-lab/labs/02-terraform-state/environments/dev`:**

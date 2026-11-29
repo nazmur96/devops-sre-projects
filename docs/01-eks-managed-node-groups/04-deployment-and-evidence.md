@@ -1,5 +1,7 @@
 # Deployment record and evidence
 
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Current checkpoint
 
 **2026-11-05: build and the three required proofs completed.** The first apply failed to launch workers; the recovery apply succeeded. Two nodes were Ready, system pods were healthy, DNS resolved from a test pod, and the learner confirmed the NGINX rollout and Ready pod. Destroy was explicitly approved and the command provided; its final result and post-destroy verification are still pending.

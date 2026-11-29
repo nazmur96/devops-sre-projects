@@ -1,5 +1,7 @@
 # Proof and cleanup plan — not yet executed
 
+> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 **No live proof has run for catalog #17.** This checklist describes acceptance
 criteria to refine when the remaining workload code is complete. A valid
 configuration or successful apply alone will not complete the lab.

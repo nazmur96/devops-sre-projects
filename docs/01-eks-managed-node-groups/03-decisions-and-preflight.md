@@ -1,5 +1,7 @@
 # Decisions and preflight checks
 
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Budget and cost awareness
 
 In the Authentik-backed AWS Console, opened Billing and Cost Management → Budgets → existing podinfo budget. The learner confirmed $40/month, alert thresholds and email recipient configured, and no filters. Therefore it covers the entire account, including both projects. Exact thresholds were not recorded. Alerts notify; they do not cap spending. No new budget was created.

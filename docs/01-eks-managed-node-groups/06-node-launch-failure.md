@@ -1,5 +1,7 @@
 # Incident: managed node group could not launch instances
 
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+
 ## Symptom and impact
 
 The first Terraform apply failed on `aws_eks_node_group.main`. AWS reported:

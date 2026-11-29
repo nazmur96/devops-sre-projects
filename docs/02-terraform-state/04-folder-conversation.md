@@ -1,12 +1,12 @@
 # Terraform Project 02 — Explained as a Conversation Between Folders
 
-> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 Imagine your Terraform project is a small company. Every folder is a different employee with a particular job.
 
 Instead of reading Terraform only as code, follow a conversation between these employees. By the end, you will understand who talks to whom, what information they exchange, and why the same filenames appear in different folders.
 
-This is **lab 02, master catalog project #16: Terraform remote state, modules and locks**. The code snippets here focus on individual ideas; they are not replacements for the complete, secured configuration in the [build guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/02-build.md).
+This is **lab 02, master catalog project #16: Terraform remote state, modules and locks**. The code snippets here focus on individual ideas; they are not replacements for the complete, secured configuration in the [build guide](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/02-build.md).
 
 ## Meet the three employees
 
@@ -312,7 +312,7 @@ use_lockfile = true
 
 After A finishes and releases the lock, another operation can acquire it. This coordinates Terraform access to one state; it does not prevent manual Console changes or protect an operation that deliberately bypasses locking.
 
-In our actual drill, A waited at the apply approval prompt. B used `-lock-timeout=5s` and received `Error acquiring the state lock` with S3 `412 PreconditionFailed`. A then completed normally. See the [captured proof and replay instructions](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/03-proof-and-cleanup.md).
+In our actual drill, A waited at the apply approval prompt. B used `-lock-timeout=5s` and received `Error acquiring the state lock` with S3 `412 PreconditionFailed`. A then completed normally. See the [captured proof and replay instructions](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/03-proof-and-cleanup.md).
 
 ## Chapter 9 — Replay the project from beginning to end
 
@@ -382,4 +382,4 @@ If you remember one conversation, remember this:
 
 **Dev:** “Terraform, keep the deployment's management record in my S3 backend.”
 
-The surrounding files organize those relationships, configure AWS access, declare version requirements, and protect state. For actual evidence and the still-pending cleanup, return to the [lab index](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/README.md).
+The surrounding files organize those relationships, configure AWS access, declare version requirements, and protect state. For actual evidence and the still-pending cleanup, return to the [lab index](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/README.md).

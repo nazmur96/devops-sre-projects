@@ -1,6 +1,6 @@
 # Terraform reference: every component and its purpose
 
-> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 This is a quick reference for our EKS lab. These items describe the intended configuration; they do not prove successful deployment. See the deployment guide for recorded results.
 
@@ -211,4 +211,4 @@ Resource ordering alone does not prove runtime health. Our required evidence rem
 - [EKS cluster IAM role](https://docs.aws.amazon.com/eks/latest/userguide/cluster-iam-role.html)
 - [EKS node IAM role](https://docs.aws.amazon.com/eks/latest/userguide/create-node-role.html)
 - [EKS networking add-ons](https://docs.aws.amazon.com/eks/latest/userguide/workloads-add-ons-available-eks.html)
-- [Full lab Terraform implementation](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/01-eks-managed-node-groups/02-terraform-implementation.md)
+- [Full lab Terraform implementation](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/01-eks-managed-node-groups/02-terraform-implementation.md)

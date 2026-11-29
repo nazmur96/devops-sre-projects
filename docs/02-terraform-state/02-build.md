@@ -1,6 +1,6 @@
 # Build the lab step by step
 
-> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 This records the completed session. Do not blindly reapply an existing deployment. Use fresh plans and inspect state first. Commands below create resources only where explicitly marked apply; obtain approval before every apply or destroy.
 
@@ -11,7 +11,7 @@ Project tools belong in the container, not on the NixOS host. The existing repo 
 **Host terminal:**
 
 ```sh
-cd ~/orca/projects/codex-k8s-projects
+cd ~/orca/projects/devops-sre-projects
 devpod list
 docker ps --format 'table {{.Names}}\t{{.Status}}'
 ```

@@ -1,11 +1,11 @@
 # Build guide and checkpoint
 
-> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 ## Environment and identity
 
 Use the existing Docker/DevPod workspace `eks-lab`, backed by the learning repo
-at `~/orca/projects/codex-k8s-projects`; container path `/workspaces/eks-lab`.
+at `~/orca/projects/devops-sre-projects`; container path `/workspaces/eks-lab`.
 The separate host folder `project-17` is not the implementation repository.
 Tools stay inside the devcontainer and come from the root `mise.toml`.
 
@@ -53,8 +53,8 @@ lab's Terraform state or cleanup scope.
 
 ## Files written so far
 
-Implementation: [labs/03-three-tier-vpc](https://github.com/nazmur96/codex-k8s-projects/tree/main/labs/03-three-tier-vpc).
-The [complete source snapshot](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/04-checkpoint-source.md)
+Implementation: [labs/03-three-tier-vpc](https://github.com/nazmur96/devops-sre-projects/tree/main/labs/03-three-tier-vpc).
+The [complete source snapshot](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/04-checkpoint-source.md)
 contains full contents for the current checkpoint, not a finished deployable lab.
 
 | File | Contents |

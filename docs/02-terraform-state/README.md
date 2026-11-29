@@ -1,6 +1,6 @@
 # Lab 02 — Terraform remote state, modules and locks
 
-> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: F-14.** This is legacy local lab 02; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 **Master catalog project #16. Completed build and proof session: November 6, 2026. Cleanup verified complete.**
 
@@ -18,11 +18,11 @@ Only dev was deployed. Staging is explained as an extension, not claimed as comp
 
 ## Read in this order
 
-Prefer learning through a story? Start with [a conversation between folders](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/04-folder-conversation.md), which follows the storage manager, project manager and network engineer through all ten chapters.
+Prefer learning through a story? Start with [a conversation between folders](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/04-folder-conversation.md), which follows the storage manager, project manager and network engineer through all ten chapters.
 
-1. [Understand the ideas](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/01-concepts.md).
-2. [Build it step by step, with complete files](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/02-build.md).
-3. [Run the proofs, troubleshoot and clean up](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/03-proof-and-cleanup.md).
+1. [Understand the ideas](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/01-concepts.md).
+2. [Build it step by step, with complete files](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/02-build.md).
+3. [Run the proofs, troubleshoot and clean up](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/03-proof-and-cleanup.md).
 
 ## What was built (now removed)
 

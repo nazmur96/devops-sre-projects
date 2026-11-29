@@ -5,7 +5,7 @@ import { resolve, dirname } from 'node:path';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = readFileSync(resolve(root, 'docs/PROJECT-GUIDE.md'), 'utf8');
 const progress = JSON.parse(readFileSync(resolve(root, 'catalog/progress.json'), 'utf8'));
-const base = 'https://github.com/nazmur96/codex-k8s-projects/blob/main/';
+const base = 'https://github.com/nazmur96/devops-sre-projects/blob/main/';
 const tracks = [
   ['F', 'Foundations'],
   ['VM', 'Linux servers & EC2'],

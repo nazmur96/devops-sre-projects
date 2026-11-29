@@ -1,6 +1,6 @@
 # Development environment and authentication
 
-> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 ## Development environment
 
@@ -34,13 +34,13 @@ Docker was selected instead of Podman because of networking issues encountered w
 On the **host**, enter the project directory and create the tool configuration:
 
 ```sh
-cd ~/orca/projects/codex-k8s-projects
+cd ~/orca/projects/devops-sre-projects
 vim mise.toml
 ```
 
 In Vim, press `i`, paste the following, then press Escape, type `:wq`, and press Enter to save and exit.
 
-Full contents of [mise.toml](https://github.com/nazmur96/codex-k8s-projects/blob/main/mise.toml):
+Full contents of [mise.toml](https://github.com/nazmur96/devops-sre-projects/blob/main/mise.toml):
 
 ```toml
 [tools]
@@ -58,7 +58,7 @@ mkdir -p .devcontainer
 vim .devcontainer/devcontainer.json
 ```
 
-Full current contents of [devcontainer.json](https://github.com/nazmur96/codex-k8s-projects/blob/main/.devcontainer/devcontainer.json):
+Full current contents of [devcontainer.json](https://github.com/nazmur96/devops-sre-projects/blob/main/.devcontainer/devcontainer.json):
 
 ```json
 {
@@ -109,7 +109,7 @@ We also tried the following **host** command, which launched Cursor:
 devpod up . --id eks-lab --provider docker --ide cursor
 ```
 
-An editor window opening does not prove its terminal is inside the container. The initial Cursor terminal returned `Outside Docker`. We attempted Cursor's **Connect via SSH** flow using `eks-lab.devpod`; its folder picker started in `/home/vscode`. The project path is `/workspaces/eks-lab`, not the host path or `/workspaces/codex-k8s-projects`. Completing the Cursor connection was not verified. SSH from an Orca terminal was verified and is our working terminal workflow.
+An editor window opening does not prove its terminal is inside the container. The initial Cursor terminal returned `Outside Docker`. We attempted Cursor's **Connect via SSH** flow using `eks-lab.devpod`; its folder picker started in `/home/vscode`. The project path is `/workspaces/eks-lab`, not the host path or `/workspaces/devops-sre-projects`. Completing the Cursor connection was not verified. SSH from an Orca terminal was verified and is our working terminal workflow.
 
 Inside the **container**:
 
@@ -125,7 +125,7 @@ Verified project path: `/workspaces/eks-lab`. Keep one host terminal and one con
 
 Expected version checks returned Terraform `1.17.1`, AWS CLI `2.39.3`, and kubectl client `1.37.2`.
 
-The prompt `vscode ➜ /workspaces/eks-lab (main) $` shows the container username, directory, and Git branch. The host prompt shows `orca/projects/codex-k8s-projects`. Use the host terminal for Docker/DevPod management and the container terminal for Terraform/AWS/kubectl. No repeated SSH login is needed while that container terminal remains connected.
+The prompt `vscode ➜ /workspaces/eks-lab (main) $` shows the container username, directory, and Git branch. The host prompt shows `orca/projects/devops-sre-projects`. Use the host terminal for Docker/DevPod management and the container terminal for Terraform/AWS/kubectl. No repeated SSH login is needed while that container terminal remains connected.
 
 Useful **host** inspection commands:
 

@@ -4,7 +4,7 @@
 
 Learn one idea, build the smallest useful system, deliberately break it, then prove recovery and clean up.
 
-[Start here](https://github.com/nazmur96/codex-k8s-projects/blob/main/README.md) · [Full Learn / Build / Prove guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/PROJECT-GUIDE.md) · [Numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md)
+[Start here](https://github.com/nazmur96/devops-sre-projects/blob/main/README.md) · [Full Learn / Build / Prove guide](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/PROJECT-GUIDE.md) · [Numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md)
 
 **Available** means an existing lab write-up with recorded build/proof evidence. **In progress** links to a partial implementation. **Coming soon** means the implementation and write-up are not yet published here; the learning objective is already in the full guide. These are historical lab records, not currently running infrastructure.
 
@@ -29,14 +29,14 @@ Local = local option; AWS = billable cloud exercise; Either = local or cloud. Re
 | **F-11** | Harden GitHub Actions workflows | Local | Coming soon |
 | **F-12** | Shared pipeline library: reusable workflows and composite actions | Local | Coming soon |
 | **F-13** | Fast, cheap CI: filters, caching, matrix and concurrency | Local | Coming soon |
-| **F-14** | [Terraform remote state, modules and locks](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/README.md) | AWS | Available |
+| **F-14** | [Terraform remote state, modules and locks](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/README.md) | AWS | Available |
 | **F-15** | Test Terraform infrastructure and detect drift | AWS | Coming soon |
 | **F-16** | Terraform in CI/CD: plan on PR, apply after approval | AWS | Coming soon |
 | **F-17** | Administer AWS/EKS without long-lived access keys | AWS | Coming soon |
 | **F-18** | IAM roles end to end: every way a person or service gets AWS access without keys | AWS | Coming soon |
 | **F-19** | Multi-account foundation: Organizations, SCPs and cross-account roles | AWS | Coming soon |
-| **F-20** | [Build a 3-tier AWS VPC with public/private subnets](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/README.md) | AWS | In progress |
-| **F-21** | [Build restrictive AWS security groups and test traffic](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/04-security-groups/README.md) | AWS | Available |
+| **F-20** | [Build a 3-tier AWS VPC with public/private subnets](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/README.md) | AWS | In progress |
+| **F-21** | [Build restrictive AWS security groups and test traffic](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/04-security-groups/README.md) | AWS | Available |
 | **F-22** | Private access to AWS services: VPC endpoints and PrivateLink | AWS | Coming soon |
 | **F-23** | Connect VPCs: peering vs Transit Gateway | AWS | Coming soon |
 | **F-24** | Site-to-site VPN from the homelab to AWS, with hybrid DNS | Either | Coming soon |
@@ -92,7 +92,7 @@ Local = local option; AWS = billable cloud exercise; Either = local or cloud. Re
 | **K8S-13** | Compare alternative Kubernetes distributions | Local | Coming soon |
 | **K8S-14** | Run your own control plane: a Talos cluster from Terraform, and etcd operations | Local | Coming soon |
 | **K8S-15** | Upgrade Kubernetes without downtime, on your own clusters and on EKS | Either | Coming soon |
-| **K8S-16** | [Run EKS from Terraform with managed node groups](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/01-eks-managed-node-groups/01-development-environment.md) | AWS | Available |
+| **K8S-16** | [Run EKS from Terraform with managed node groups](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/01-eks-managed-node-groups/01-development-environment.md) | AWS | Available |
 | **K8S-17** | Use Kubernetes ServiceAccount IAM with IRSA | AWS | Coming soon |
 | **K8S-18** | Give a pod S3 access with EKS Pod Identity | AWS | Coming soon |
 | **K8S-19** | Dynamically provision EBS volumes for EKS pods | AWS | Coming soon |
@@ -178,10 +178,10 @@ Local = local option; AWS = billable cloud exercise; Either = local or cloud. Re
 
 ## Existing lab evidence
 
-- **[F-14 — Terraform remote state, modules and locks](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/README.md):** Build, proofs and cleanup recorded complete on November 6, 2026.
-- **[F-20 — Build a 3-tier AWS VPC with public/private subnets](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/README.md):** Implementation checkpoint dated November 7, 2026; not deployed and live proofs pending.
-- **[F-21 — Build restrictive AWS security groups and test traffic](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/04-security-groups/README.md):** Build, allowed/denied traffic proofs and cleanup recorded complete on November 8, 2026.
-- **[K8S-16 — Run EKS from Terraform with managed node groups](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/01-eks-managed-node-groups/01-development-environment.md):** Build and required proofs recorded complete. November 6 cleanup checks found empty state and no named cluster, VPC or NAT Elastic IP; a separate orphaned-volume scan was not captured.
+- **[F-14 — Terraform remote state, modules and locks](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/README.md):** Build, proofs and cleanup recorded complete on November 6, 2026.
+- **[F-20 — Build a 3-tier AWS VPC with public/private subnets](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/README.md):** Implementation checkpoint dated November 7, 2026; not deployed and live proofs pending.
+- **[F-21 — Build restrictive AWS security groups and test traffic](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/04-security-groups/README.md):** Build, allowed/denied traffic proofs and cleanup recorded complete on November 8, 2026.
+- **[K8S-16 — Run EKS from Terraform with managed node groups](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/01-eks-managed-node-groups/01-development-environment.md):** Build and required proofs recorded complete. November 6 cleanup checks found empty state and no named cluster, VPC or NAT Elastic IP; a separate orphaned-volume scan was not captured.
 
 ## Maintaining this index
 

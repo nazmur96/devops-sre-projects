@@ -1,6 +1,6 @@
 # Lab 04 — Restrictive AWS security groups
 
-> **Current catalog: F-21.** This is legacy local lab 04; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: F-21.** This is legacy local lab 04; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 **Master catalog #18: Build restrictive AWS security groups and test traffic.
 Build and proof session: November 8, 2026.**
@@ -20,12 +20,12 @@ alone decides who gets through.
 
 ## Read in order
 
-1. [Concepts](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/04-security-groups/01-concepts.md):
+1. [Concepts](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/04-security-groups/01-concepts.md):
    default deny, two rules per connection, the probe, timeouts, and access options.
-2. [Build, with complete files](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/04-security-groups/02-build.md).
-3. [Proofs, break drill, cost and cleanup](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/04-security-groups/03-proof-and-cleanup.md).
+2. [Build, with complete files](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/04-security-groups/02-build.md).
+3. [Proofs, break drill, cost and cleanup](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/04-security-groups/03-proof-and-cleanup.md).
 
-Implementation: [labs/04-security-groups](https://github.com/nazmur96/codex-k8s-projects/tree/main/labs/04-security-groups).
+Implementation: [labs/04-security-groups](https://github.com/nazmur96/devops-sre-projects/tree/main/labs/04-security-groups).
 
 ## Topology (now removed)
 

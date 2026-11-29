@@ -1,11 +1,11 @@
 # Complete checkpoint source — November 7, 2026
 
-> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 These are the complete files written so far for catalog #17, lab 03. This is an
 **unfinished implementation**, not a ready-to-apply application. EC2 resources,
 startup/bootstrap wiring, target registrations and state-backend selection are
-still pending. See the [build checkpoint](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/02-build-and-checkpoint.md).
+still pending. See the [build checkpoint](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/02-build-and-checkpoint.md).
 
 All paths below are relative to `/workspaces/eks-lab/labs/03-three-tier-vpc`.
 The source directory is authoritative; this snapshot records the teaching checkpoint.

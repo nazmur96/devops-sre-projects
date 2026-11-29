@@ -1,6 +1,6 @@
 # Deployment record and evidence
 
-> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: K8S-16.** This is legacy local lab 01; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 ## Current checkpoint
 
@@ -231,4 +231,4 @@ Review the proposed deletions and enter `yes` to confirm this lab’s destructio
 
 The learner reported empty state, ResourceNotFoundException for cluster eks-lab, and empty arrays for the named eks-lab-vpc and eks-lab-nat-eip checks under the verified AuthentikAdmin account. This supersedes the earlier pending status for these specific checks. A separate orphaned-volume scan and the original destroy-complete output were not captured. These are learner-supplied results, not a new agent-run AWS audit.
 
-[Full commands and evidence boundaries](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/02-terraform-state/03-proof-and-cleanup.md).
+[Full commands and evidence boundaries](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/02-terraform-state/03-proof-and-cleanup.md).

@@ -1,6 +1,6 @@
 # Lab 03 — Three-tier AWS VPC
 
-> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/CATALOG-NUMBERING.md).
+> **Current catalog: F-20.** This is legacy local lab 03; any older catalog numbers below are historical. [See the numbering map](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/CATALOG-NUMBERING.md).
 
 **Master catalog #17: Build a 3-tier AWS VPC with public/private subnets.**
 
@@ -18,10 +18,10 @@ apply this partial configuration as if it were a working application.
 
 ## Read in order
 
-1. [Design and concepts](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/01-design-and-concepts.md).
-2. [Build guide and checkpoint](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/02-build-and-checkpoint.md).
-3. [Complete checkpoint source](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/04-checkpoint-source.md).
-4. [Proof and cleanup plan](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/03-three-tier-vpc/03-proof-and-cleanup.md).
+1. [Design and concepts](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/01-design-and-concepts.md).
+2. [Build guide and checkpoint](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/02-build-and-checkpoint.md).
+3. [Complete checkpoint source](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/04-checkpoint-source.md).
+4. [Proof and cleanup plan](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/03-three-tier-vpc/03-proof-and-cleanup.md).
 
 ## Planned topology
 
